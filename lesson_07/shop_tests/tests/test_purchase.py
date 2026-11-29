@@ -12,7 +12,7 @@ def test_purchase(browser):
     )
     cart = shop.open_cart()
     checkout = cart.open_checkout()
-    checkout.fill_customer_info("Петр", "Прохоров", "629603")
+    checkout.fill_customer_info("Хизри", "Гусейнов", "368120")
 
     total = checkout.get_total()
 

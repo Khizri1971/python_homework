@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="5e5f4711-188c-4bd0-a4a2-7fde026f689a" name="Changes" comment="test7">
+      <change afterPath="$PROJECT_DIR$/lesson_08/conftest.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lesson_08/test_create_project.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lesson_08/test_get_project.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lesson_08/test_update_project.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lesson_04/test_string_utils.py" beforeDir="false" afterPath="$PROJECT_DIR$/lesson_04/test_string_utils.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lesson_05/test_lesson05_task1.py" beforeDir="false" afterPath="$PROJECT_DIR$/lesson_05/test_lesson05_task1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lesson_07/shop_tests/conftest.py" beforeDir="false" afterPath="$PROJECT_DIR$/lesson_07/shop_tests/conftest.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lesson_07/shop_tests/tests/test_purchase.py" beforeDir="false" afterPath="$PROJECT_DIR$/lesson_07/shop_tests/tests/test_purchase.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="PUSH_AUTO_UPDATE" value="true" />
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="lesson8" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;history&quot;: [
+    {
+      &quot;assignee&quot;: &quot;Khizri1971&quot;
+    }
+  ],
+  &quot;lastFilter&quot;: {
+    &quot;assignee&quot;: &quot;Khizri1971&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Khizri1971/python_homework.git&quot;,
+    &quot;accountId&quot;: &quot;ad2e77bb-b88a-4df8-870e-a411dd8149e3&quot;
+  },
+  &quot;recentNewPullRequestHead&quot;: {
+    &quot;server&quot;: {
+      &quot;useHttp&quot;: false,
+      &quot;host&quot;: &quot;github.com&quot;,
+      &quot;port&quot;: null,
+      &quot;suffix&quot;: null
+    },
+    &quot;owner&quot;: &quot;Khizri1971&quot;,
+    &quot;repository&quot;: &quot;python_homework&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="3KBqvNesJPqIFy8bD9PpEL1TigF" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python tests.Python tests in test_string_utils.py.executor": "Run",
+    "Python tests.pytest in test_calculator.py (1).executor": "Run",
+    "Python tests.pytest in test_calculator.py.executor": "Run",
+    "Python tests.pytest in test_online_store.py.executor": "Run",
+    "Python tests.pytest in test_purchase.py.executor": "Run",
+    "Python.Calculator_test..executor": "Run",
+    "Python.calculator_page.executor": "Run",
+    "Python.checkout_page.executor": "Run",
+    "Python.click_start.executor": "Run",
+    "Python.conftest.executor": "Run",
+    "Python.lesson_3_task_1.executor": "Run",
+    "Python.lesson_3_task_2.executor": "Run",
+    "Python.lesson_3_task_3.executor": "Run",
+    "Python.mailing.executor": "Run",
+    "Python.string_utils.executor": "Run",
+    "Python.test_01_form.executor": "Run",
+    "Python.test_02_calc.executor": "Run",
+    "Python.test_03_shop.executor": "Run",
+    "Python.test_calculator.executor": "Run",
+    "Python.test_example..executor": "Run",
+    "Python.test_img.executor": "Run",
+    "Python.test_lesson05_task1.executor": "Run",
+    "Python.test_lesson05_task2.executor": "Run",
+    "Python.test_lesson05_task3.executor": "Run",
+    "Python.test_lesson06_task1.executor": "Run",
+    "Python.test_lesson06_task2.executor": "Run",
+    "Python.user.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "lesson8",
+    "git.auto.fetch.suggestion.counter": "2",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Хизри\PycharmProjects\python_homework\lesson_07" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Python.calculator_page">
+    <configuration name="calculator_page" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="~\PycharmProjects\python_homework\.venv" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/lesson_07/Pages" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <module name="" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/lesson_07/Pages/calculator_page.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="checkout_page" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="python_homework" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/lesson_07/shop_tests/pages" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/lesson_07/shop_tests/pages/checkout_page.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="pytest in test_calculator.py" type="tests" factoryName="py.test" temporary="true" nameIsGenerated="true">
+      <module name="python_homework" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="_new_keywords" value="&quot;&quot;" />
+      <option name="_new_parameters" value="&quot;&quot;" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;$PROJECT_DIR$/lesson_07/tests/test_calculator.py&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.checkout_page" />
+        <item itemvalue="Python.calculator_page" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-c6d794e1806d-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.8665.309" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="5e5f4711-188c-4bd0-a4a2-7fde026f689a" name="Changes" comment="" />
+      <created>1791041542099</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1791041542099</updated>
+    </task>
+    <task id="LOCAL-00001" summary="create class">
+      <option name="closed" value="true" />
+      <created>1791043118181</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1791043118181</updated>
+    </task>
+    <task id="LOCAL-00002" summary="list objects">
+      <option name="closed" value="true" />
+      <created>1791051311710</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1791051311710</updated>
+    </task>
+    <task id="LOCAL-00003" summary="inner class">
+      <option name="closed" value="true" />
+      <created>1791056256522</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1791056256522</updated>
+    </task>
+    <task id="LOCAL-00004" summary="string_utils.py">
+      <option name="closed" value="true" />
+      <created>1791908882014</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1791908882014</updated>
+    </task>
+    <task id="LOCAL-00005" summary="string_utils.py">
+      <option name="closed" value="true" />
+      <created>1791910720813</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1791910720813</updated>
+    </task>
+    <task id="LOCAL-00006" summary="string_utils">
+      <option name="closed" value="true" />
+      <created>1791911104058</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1791911104058</updated>
+    </task>
+    <task id="LOCAL-00007" summary="test">
+      <option name="closed" value="true" />
+      <created>1791913356090</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1791913356090</updated>
+    </task>
+    <task id="LOCAL-00008" summary="test">
+      <option name="closed" value="true" />
+      <created>1792775604277</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1792775604277</updated>
+    </task>
+    <task id="LOCAL-00009" summary="test">
+      <option name="closed" value="true" />
+      <created>1793642895490</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1793642895490</updated>
+    </task>
+    <task id="LOCAL-00010" summary="test6">
+      <option name="closed" value="true" />
+      <created>1793990827657</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1793990827657</updated>
+    </task>
+    <task id="LOCAL-00011" summary="test7">
+      <option name="closed" value="true" />
+      <created>1794813469986</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1794813469986</updated>
+    </task>
+    <option name="localTasksCounter" value="12" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="lesson6" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="create class" />
+    <MESSAGE value="list objects" />
+    <MESSAGE value="inner class" />
+    <MESSAGE value="test04" />
+    <MESSAGE value="Test_04" />
+    <MESSAGE value="string_utils.py" />
+    <MESSAGE value="string_utils" />
+    <MESSAGE value="test" />
+    <MESSAGE value="test6" />
+    <MESSAGE value="test7" />
+    <option name="LAST_COMMIT_MESSAGE" value="test7" />
+  </component>
+</project>

@@ -1,36 +1,40 @@
 import pytest
+from lesson_04.string_utils import StringUtils
 
 
-class StringUtils:
-    """Класс с полезными утилитами для обработки и анализа строк."""
+# class StringUtils:
+#    """Класс с полезными утилитами для обработки и анализа строк."""
 
-    @staticmethod
-    def capitalize(text: str) -> str:
-        """Делает первую букву строки заглавной, не изменяя регистр остальных букв."""
-        if not text:
-            return text
-        return text[0].upper() + text[1:]
+@staticmethod
+def capitalize(text: str) -> str:
+    """Делает первую букву строки заглавной, не изменяя регистр остальных букв."""
+    if not text:
+        return text
+    return text[0].upper() + text[1:]
 
-    @staticmethod
-    def trim(text: str) -> str:
-        """Удаляет пробельные символы с начала и конца строки."""
-        if text is None:
-            raise ValueError("Входное значение не может быть None")
-        return text.strip()
 
-    @staticmethod
-    def contains(text: str, substring: str) -> bool:
-        """Проверяет, содержится ли подстрока в строке (чувствительно к регистру)."""
-        if text is None or substring is None:
-            raise ValueError("Аргументы не могут быть None")
-        return substring in text
+@staticmethod
+def trim(text: lstr) -> lstr:
+    """Удаляет пробельные символы с начала строки."""
+    if text is None:
+        raise ValueError("Входное значение не может быть None")
+    return text.strip()
 
-    @staticmethod
-    def delete_symbol(text: str, symbol: str) -> str:
-        """Удаляет все вхождения указанного символа из строки."""
-        if text is None or symbol is None:
-            raise ValueError("Аргументы не могут быть None")
-        return text.replace(symbol, "")
+
+@staticmethod
+def contains(text: str, substring: str) -> bool:
+    """Проверяет, содержится ли подстрока в строке (чувствительно к регистру)."""
+    if text is None or substring is None:
+        raise ValueError("Аргументы не могут быть None")
+    return substring in text
+
+
+@staticmethod
+def delete_symbol(text: str, symbol: str) -> str:
+    """Удаляет все вхождения указанного символа из строки."""
+    if text is None or symbol is None:
+        raise ValueError("Аргументы не могут быть None")
+    return text.replace(symbol, "")
 
 
 # =====================================================================
@@ -49,15 +53,15 @@ def test_capitalize_positive(input_str, expected):
 
 
 # --- Тесты для метода trim ---
-@pytest.mark.parametrize("input_str, expected", [
+@pytest.mark.parametrize("input_lstr, expected", [
     ("  привет  ", "привет"),
     ("\n\t тест \t\n", "тест"),
     ("без_пробелов", "без_пробелов"),
     (" ", ""),
     ("", ""),
 ])
-def test_trim_positive(input_str, expected):
-    assert StringUtils.trim(input_str) == expected
+def test_trim_positive(input_lstr, expected):
+    assert StringUtils.trim(input_lstr) == expected
 
 
 def test_trim_negative_none():
