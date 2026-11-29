@@ -4,15 +4,13 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5e5f4711-188c-4bd0-a4a2-7fde026f689a" name="Changes" comment="test7">
-      <change afterPath="$PROJECT_DIR$/lesson_08/conftest.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lesson_08/test_create_project.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lesson_08/test_get_project.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lesson_08/test_update_project.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lesson_04/test_string_utils.py" beforeDir="false" afterPath="$PROJECT_DIR$/lesson_04/test_string_utils.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lesson_05/test_lesson05_task1.py" beforeDir="false" afterPath="$PROJECT_DIR$/lesson_05/test_lesson05_task1.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lesson_07/shop_tests/conftest.py" beforeDir="false" afterPath="$PROJECT_DIR$/lesson_07/shop_tests/conftest.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lesson_07/shop_tests/tests/test_purchase.py" beforeDir="false" afterPath="$PROJECT_DIR$/lesson_07/shop_tests/tests/test_purchase.py" afterDir="false" />
+    <list default="true" id="5e5f4711-188c-4bd0-a4a2-7fde026f689a" name="Changes" comment="test8">
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lesson_08/conftest.py" beforeDir="false" afterPath="$PROJECT_DIR$/lesson_08/conftest.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lesson_08/test_create_project.py" beforeDir="false" afterPath="$PROJECT_DIR$/lesson_08/test_create_project.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lesson_08/test_get_project.py" beforeDir="false" afterPath="$PROJECT_DIR$/lesson_08/test_get_project.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lesson_08/test_update_project.py" beforeDir="false" afterPath="$PROJECT_DIR$/lesson_08/test_update_project.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -82,6 +80,7 @@
     "Python tests.pytest in test_calculator.py.executor": "Run",
     "Python tests.pytest in test_online_store.py.executor": "Run",
     "Python tests.pytest in test_purchase.py.executor": "Run",
+    "Python..evn.executor": "Run",
     "Python.Calculator_test..executor": "Run",
     "Python.calculator_page.executor": "Run",
     "Python.checkout_page.executor": "Run",
@@ -96,19 +95,22 @@
     "Python.test_02_calc.executor": "Run",
     "Python.test_03_shop.executor": "Run",
     "Python.test_calculator.executor": "Run",
+    "Python.test_create_project.executor": "Run",
     "Python.test_example..executor": "Run",
+    "Python.test_get_project.executor": "Run",
     "Python.test_img.executor": "Run",
     "Python.test_lesson05_task1.executor": "Run",
     "Python.test_lesson05_task2.executor": "Run",
     "Python.test_lesson05_task3.executor": "Run",
     "Python.test_lesson06_task1.executor": "Run",
     "Python.test_lesson06_task2.executor": "Run",
+    "Python.test_update_project.executor": "Run",
     "Python.user.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "lesson8",
+    "git-widget-placeholder": "#9 on lesson8",
     "git.auto.fetch.suggestion.counter": "2",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.jshint": "true",
@@ -124,8 +126,8 @@
       <recent name="C:\Users\Хизри\PycharmProjects\python_homework\lesson_07" />
     </key>
   </component>
-  <component name="RunManager" selected="Python.calculator_page">
-    <configuration name="calculator_page" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+  <component name="RunManager" selected="Python.test_get_project">
+    <configuration name=".env.example" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
       <option name="PARENT_ENVS" value="true" />
@@ -134,14 +136,14 @@
       </envs>
       <option name="SDK_HOME" value="" />
       <option name="SDK_NAME" value="~\PycharmProjects\python_homework\.venv" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/lesson_07/Pages" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/lesson_08" />
       <option name="IS_MODULE_SDK" value="false" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <option name="DEBUG_JUST_MY_CODE" value="false" />
       <module name="" />
       <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/lesson_07/Pages/calculator_page.py" />
+      <option name="SCRIPT_NAME" value="C:\Users\Хизри\PycharmProjects\python_homework\lesson_08\.env.example" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -174,29 +176,88 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="pytest in test_calculator.py" type="tests" factoryName="py.test" temporary="true" nameIsGenerated="true">
-      <module name="python_homework" />
+    <configuration name="test_create_project" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
       <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
-      <option name="IS_MODULE_SDK" value="true" />
+      <option name="SDK_NAME" value="~\PycharmProjects\python_homework\.venv" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/lesson_08" />
+      <option name="IS_MODULE_SDK" value="false" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <module name="" />
       <option name="RUN_TOOL" value="" />
-      <option name="_new_keywords" value="&quot;&quot;" />
-      <option name="_new_parameters" value="&quot;&quot;" />
-      <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;$PROJECT_DIR$/lesson_07/tests/test_calculator.py&quot;" />
-      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/lesson_08/test_create_project.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="test_get_project" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="~\PycharmProjects\python_homework\.venv" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/lesson_08" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <module name="" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/lesson_08/test_get_project.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="test_update_project" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="~\PycharmProjects\python_homework\.venv" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/lesson_08" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <module name="" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/lesson_08/test_update_project.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Python.test_get_project" />
+        <item itemvalue="Python.test_update_project" />
+        <item itemvalue="Python.test_create_project" />
+        <item itemvalue="Python..env.example" />
         <item itemvalue="Python.checkout_page" />
-        <item itemvalue="Python.calculator_page" />
       </list>
     </recent_temporary>
   </component>
@@ -303,7 +364,15 @@
       <option name="project" value="LOCAL" />
       <updated>1794813469986</updated>
     </task>
-    <option name="localTasksCounter" value="12" />
+    <task id="LOCAL-00012" summary="test8">
+      <option name="closed" value="true" />
+      <created>1795811406302</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1795811406302</updated>
+    </task>
+    <option name="localTasksCounter" value="13" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -343,6 +412,7 @@
     <MESSAGE value="test" />
     <MESSAGE value="test6" />
     <MESSAGE value="test7" />
-    <option name="LAST_COMMIT_MESSAGE" value="test7" />
+    <MESSAGE value="test8" />
+    <option name="LAST_COMMIT_MESSAGE" value="test8" />
   </component>
 </project>
