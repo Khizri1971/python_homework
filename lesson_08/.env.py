@@ -1,0 +1,4 @@
+YOUGILE_BASE_URL=https://ru.yougile.com/api-v2
+YOUGILE_LOGIN= "gusejnov010971@gmail.com",
+YOUGILE_PASSWORD= "Hizri-1971"
+YOUGILE_TOKEN= "yNkWvt9KhwLBGQg5TpTJ8X8pjD-ID1XrvNGp6SmMv7tcphQKWQ5XMVF_NEqiJttE"

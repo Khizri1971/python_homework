@@ -1,9 +1,10 @@
+import os
 from dotenv import load_dotenv
 
 load_dotenv()
-import os
-import uuid
-import pytest
+
+TOKEN = os.getenv("YOUGILE_TOKEN")
+BASE_URL = os.getenv("YOUGILE_BASE_URL")
 
 from api.yougile_api import YougileProjects
 
